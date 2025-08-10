@@ -94,11 +94,10 @@
 - **Techniques:** CNN, ResNet-50, DenseNet121, EfficientNet-B4, UNet, VGG-19, InceptionV3, MobileNet, grad-CAM, score-CAM, transfer learning, curriculum learning, metadata, CV-5, GAN
 
 **Best Results**
-| Metric | Value |
-|---|---|
-| Accuracy | 94.5% |
-| Sensitivity | 92.8% |
-| AUC | 97.9 |
+| AUC | Dataset | Context |
+|---|---|---|
+| [98.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6814828/) | AMC, SNUBH | Curriculum Learning, Korea, ~15k patients|
+| [90.0](https://arxiv.org/pdf/1904.01654) | CXR-14 | 3217 images, revised by radiologists. Binary classification. Inception-ResNet-v2, dilated ResNet, transfer Learning, cross-validation. 100% precision, 50% recall normal class |
 
 ## Chest X-Ray Datasets
 
