@@ -18,9 +18,7 @@
     - [Paper](https://arxiv.org/pdf/2405.19538v1)
 
 
-# Chest X-ray Datasets — Unified & Sorted
-
-Sorted by **year released** (items **without year first**). For the **same year**, rows go from **fewest → most X-rays**.
+# Chest X-ray Datasets
 
 | Dataset | Year released | Patients | X-rays | Resolution | # Labels | Reports | DICOM | Meta | Use case | Availability |
 |---|:---:|---:|---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
