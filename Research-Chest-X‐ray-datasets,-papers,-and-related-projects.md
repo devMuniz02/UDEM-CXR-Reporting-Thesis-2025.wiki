@@ -99,25 +99,7 @@
 | [98.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6814828/) | AMC, SNUBH | Curriculum Learning, Korea, ~15k patients|
 | [90.0](https://arxiv.org/pdf/1904.01654) | CXR-14 | 3217 images, revised by radiologists. Binary classification. Inception-ResNet-v2, dilated ResNet, transfer Learning, cross-validation. 100% precision, 50% recall normal class |
 
-## Chest X-Ray Datasets
-
-<img width="620" height="277" alt="image" src="https://github.com/user-attachments/assets/c4b2ea25-1c54-4ba4-8057-40bfdbdb6a1a" />
-
-- [MIMIC-CXR](https://physionet.org/content/mimic-cxr/2.1.0/) - Restricted-access
-- [OpenI](https://pubmed.ncbi.nlm.nih.gov/26133894/)
-- [CheXpert](https://stanfordmlgroup.github.io/competitions/chexpert/) 
-    - Stanford CheXpert competition - [Top 1% paper](https://arxiv.org/pdf/2012.03173)
-- [BraX](https://physionet.org/content/brax/1.1.0/) - Restricted-access
-- [CandidPTX](https://ourarchive.otago.ac.nz/esploro/outputs/dataset/CANDID-PTX/9926556140101891) - Closed access to users outside Health New Zealand
-- [NIH](https://nihcc.app.box.com/v/ChestXray-NIHCC)
-    - [Paper](https://arxiv.org/pdf/2405.19538v1)
-- [PadChest](https://bimcv.cipf.es/bimcv-projects/padchest/) -> Grounded-Reporting -> [PadChest-GR](https://bimcv.cipf.es/bimcv-projects/padchest-gr/)
-    - [Paper GR](https://arxiv.org/pdf/2411.05085)
-- [VinDR](https://www.physionet.org/content/vindr-cxr/1.0.0/) - Restricted-access
-- [MIDRC](https://www.midrc.org/) - Couldn't find the exact link to download
-- JF Healthcare - Not available
-- [CheXpert Plus](https://aimi.stanford.edu/datasets/chexpert-plus)
-    - [Paper](https://arxiv.org/pdf/2405.19538v1)
+## [Chest X-Ray Datasets](https://github.com/devMuniz02/Chest-X-ray-Diagnosis-Automated-Reporting-using-CNNs-and-LLMs---UDEM-PEF-Thesis-Fall-2025/wiki/Chest-X%E2%80%90Ray-Datasets)
 
 ## Dataset used in PEF - NIH and/or CheXpert Plus
 
