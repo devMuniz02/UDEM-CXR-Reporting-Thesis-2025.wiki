@@ -11,7 +11,7 @@
 - [NIH](https://nihcc.app.box.com/v/ChestXray-NIHCC)
     - [Paper](https://arxiv.org/pdf/2405.19538v1)
 - [PadChest](https://bimcv.cipf.es/bimcv-projects/padchest/) -> Grounded-Reporting -> [PadChest-GR](https://bimcv.cipf.es/bimcv-projects/padchest-gr/)
-    - [Paper](https://arxiv.org/pdf/2411.05085)
+    - [Paper GR](https://arxiv.org/pdf/2411.05085)
 - [VinDR](https://www.physionet.org/content/vindr-cxr/1.0.0/) - Restricted-access
 - [MIDRC](https://www.midrc.org/) - Couldn't find the exact link to download
 - JF Healthcare - Not available
