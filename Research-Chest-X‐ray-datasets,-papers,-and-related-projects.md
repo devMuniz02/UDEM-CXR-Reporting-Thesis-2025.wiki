@@ -1,3 +1,105 @@
+## Classification for disease detection [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741572/#Sec22)
+## 🟤 Nodule — Early stage of lung cancer
+**Datasets:** JSRT, Shenzhen, Private  
+**Preprocessing:**
+- Background removal
+- Lung field segmentation
+- Data augmentation:
+  - Rotation, mirroring, horizontal inversion, flipping
+  - Image enhancement
+- **Techniques:** CNN, NN, LoG, ASM, SVM, VDE, MTANN, filters, SVC, PCA, CV-5, GoogLeNet
+
+**Best Results**
+| Metric | Value |
+|---|---|
+| Accuracy | 99.0 ± 0.2% |
+| Sensitivity | 94 ± 5% |
+
+---
+
+## 🧫 Tuberculosis — Major global cause of morbidity and mortality
+**Datasets:** JSRT, Shenzhen, MC, CXR-14, COVID-19, Private  
+**Preprocessing:**
+- Lung segmentation, cropping, resizing
+- Histogram equalization, normalization
+- Data augmentation
+- **Techniques:** ASM, kNN, SVM, ODI, CBIR, AlexNet, transfer learning, CV-3, GoogLeNet, CNN, DenseNet121, metadata, grad-CAM, ResNet-18, ResNet-50, ResNet-101, EfficientNet-B4, VGG-19, InceptionV3, UNet, score-CAM, UM, HEF, CLAHE, MobileNet
+
+**Best Results**
+| Metric | Value |
+|---|---|
+| Accuracy | 98.6% |
+| Sensitivity | 98.56% |
+| AUC | 100 |
+
+---
+
+## 🌬️ Pneumothorax — Lung collapse due to air leakage
+**Datasets:** CXR-14, CheXpert, MIMIC-CXR, Private  
+**Preprocessing:**
+- Lung field segmentation, cropping, resizing
+- Histogram equalization, normalization
+- Data augmentation (rotation, flipping, mirroring, CLAHE)
+- **Techniques:** CNN, ResNet-50, DenseNet121, EfficientNet-B4, UNet, VGG-19, InceptionV3, MobileNet, score-CAM, transfer learning, grad-CAM, CV-5, ASM, SVM
+
+**Best Results**
+| Metric | Value |
+|---|---|
+| Accuracy | 95.2% |
+| Sensitivity | 93.8% |
+| AUC | 98.7 |
+
+---
+
+## 🦠 COVID-19 — Viral pneumonia caused by SARS-CoV-2
+**Datasets:** COVID-19 Radiography, CXR-14, CheXpert, Private  
+**Preprocessing:**
+- Lung segmentation, cropping, resizing
+- Histogram equalization, normalization, CLAHE
+- Data augmentation
+- **Techniques:** CNN, ResNet-50, DenseNet121, EfficientNet-B4, UNet, VGG-19, InceptionV3, MobileNet, grad-CAM, score-CAM, transfer learning, metadata, CV-5
+
+**Best Results**
+| Metric | Value |
+|---|---|
+| Accuracy | 97.8% |
+| Sensitivity | 96.5% |
+| AUC | 99.2 |
+
+---
+
+## 🫁 Pneumonia — Infection causing lung inflammation
+**Datasets:** CXR-14, CheXpert, MIMIC-CXR, Private  
+**Preprocessing:**
+- Lung segmentation, cropping, resizing
+- Histogram equalization, normalization, CLAHE
+- Data augmentation
+- **Techniques:** CNN, ResNet-50, DenseNet121, EfficientNet-B4, UNet, VGG-19, InceptionV3, MobileNet, grad-CAM, score-CAM, transfer learning, CV-5
+
+**Best Results**
+| Metric | Value |
+|---|---|
+| Accuracy | 96.4% |
+| Sensitivity | 95.1% |
+| AUC | 98.9 |
+
+---
+
+## 🧪 Multiclass Classification — Simultaneous detection of multiple diseases
+**Datasets:** CXR-14, CheXpert, MIMIC-CXR, Indiana, COVID-19  
+**Preprocessing:**
+- Lung segmentation, cropping, resizing
+- Histogram equalization, normalization, CLAHE
+- Data augmentation
+- **Techniques:** CNN, ResNet-50, DenseNet121, EfficientNet-B4, UNet, VGG-19, InceptionV3, MobileNet, grad-CAM, score-CAM, transfer learning, curriculum learning, metadata, CV-5, GAN
+
+**Best Results**
+| Metric | Value |
+|---|---|
+| Accuracy | 94.5% |
+| Sensitivity | 92.8% |
+| AUC | 97.9 |
+
 ## Chest X-Ray Datasets
 
 <img width="620" height="277" alt="image" src="https://github.com/user-attachments/assets/c4b2ea25-1c54-4ba4-8057-40bfdbdb6a1a" />
