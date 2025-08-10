@@ -1,3 +1,5 @@
+Good review of VLMs [LINK](https://arxiv.org/pdf/2403.02469)
+
 | Paper (link) | Year | Dataset (patients / images) | Model used | AUC (per-label → macro-mean) |
 |---|---:|---|---|---|
 | [ChestX-ray8: Hospital-Scale Chest X-ray Database and Benchmarks](https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf) | 2017 | ChestX-ray8 (32,717 / 108,948) | ResNet-50 (CNN) | Atelectasis 0.7069; Cardiomegaly 0.8141; Effusion 0.7362; Infiltration 0.6128; Mass 0.5609; Nodule 0.7164; Pneumonia 0.6333; Pneumothorax 0.7891 → **0.696** |
