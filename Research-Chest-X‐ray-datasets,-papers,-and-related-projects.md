@@ -1,5 +1,3 @@
-# Project
-
 ## Chest X-Ray Datasets
 
 <img width="620" height="277" alt="image" src="https://github.com/user-attachments/assets/c4b2ea25-1c54-4ba4-8057-40bfdbdb6a1a" />
