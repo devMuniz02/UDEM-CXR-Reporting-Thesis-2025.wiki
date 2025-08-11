@@ -1,3 +1,4 @@
+Check SOTA table on [LINK](https://arxiv.org/pdf/2312.16151)
 Good surveys of VLMs [LINK](https://arxiv.org/pdf/2403.02469) [LINK2](https://arxiv.org/pdf/2408.12880)
 
 | Paper (link) | Year | Dataset (patients / images) | Model used | AUC (per-label → macro-mean) |
