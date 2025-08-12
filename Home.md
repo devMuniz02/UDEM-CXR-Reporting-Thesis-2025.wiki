@@ -1,6 +1,12 @@
-Welcome to the Chest-X-ray-Diagnosis-Automated-Reporting-using-CNNs-and-LLMs---UDEM-PEF-Thesis-Fall-2025 wiki!
+# Chest X-ray Diagnosis · Automated Reporting (CNNs + LLMs)
 
-To see our Research Click [HERE](https://github.com/devMuniz02/Chest-X-ray-Diagnosis-Automated-Reporting-using-CNNs-and-LLMs---UDEM-PEF-Thesis-Fall-2025/wiki/Research-Chest-X%E2%80%90ray-datasets,-papers,-and-related-projects)
-- [Chest X-ray datasets](https://github.com/devMuniz02/Chest-X-ray-Diagnosis-Automated-Reporting-using-CNNs-and-LLMs---UDEM-PEF-Thesis-Fall-2025/wiki/-Chest-X%E2%80%90Ray-Datasets)
-- [Previous works](https://github.com/devMuniz02/Chest-X-ray-Diagnosis-Automated-Reporting-using-CNNs-and-LLMs---UDEM-PEF-Thesis-Fall-2025/wiki/Previous-papers)
-- [Previous works results](https://github.com/devMuniz02/Chest-X-ray-Diagnosis-Automated-Reporting-using-CNNs-and-LLMs---UDEM-PEF-Thesis-Fall-2025/wiki/Previous-papers-results)
+Bienvenido/a al proyecto de tesis UDEM (PEF · Fall 2025).
+
+**Empieza aquí:**
+- 👉 [[Chest X-Ray Datasets]]
+- 🧪 [[Techniques used]]
+- 📊 [[SOTA (State of the art) Disease Classification]]
+- 📚 [[Previous papers]]
+- ✅ [[Previous papers results]]
+- 🚀 [[Model Products available]]
+- 📝 [[Research Chest X-ray datasets, papers...]]
