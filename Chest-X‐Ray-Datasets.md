@@ -20,7 +20,7 @@
 
 ---
 
-## Notes — complete label names for datasets
+## Complete label names for datasets
 
 **NIH (CXR-14)** — 14 labels:  
 Atelectasis; Cardiomegaly; Consolidation; Edema; Effusion; Emphysema; Fibrosis; Hernia; Infiltration; Mass; Nodule; Pleural Thickening; Pneumonia; Pneumothorax.
