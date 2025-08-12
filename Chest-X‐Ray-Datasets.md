@@ -1,4 +1,4 @@
-# Chest X-ray Datasets
+<small>
 
 | Dataset | Year released | Patients | X-rays | Resolution | # Labels | Reports | DICOM | Meta | Use case | Availability |
 |---|:---:|---:|---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
@@ -18,6 +18,7 @@
 | BraX | 2022 | 18,442 | 40,967 | – | **14** | – | – | – | **Classification** | [Restricted-access](https://physionet.org/content/brax/1.1.0/) |
 | **CheXpert Plus** | **2024** | **64,725** | **223,462** | **–** | **14** | **✓** | **✓** | **✓** | **Classification** | [**Public**](https://aimi.stanford.edu/datasets/chexpert-plus) |
 
+</small>
 \* PadChest reports are in Spanish.
 
 ---
