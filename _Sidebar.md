@@ -5,15 +5,11 @@
 ### Data
 - [[Chest X‐Ray Datasets]]
 
-### Methods
-- [[Techniques used]]
-
-### Experiments & Results
-- [[SOTA (State of the art) Dissease Classification Results]]
-- [[Previous papers results]]
-
 ### Literature
 - [[Previous papers]]
+- [[Previous papers results]]
+- [[Techniques already implemented by others]]
+- [[SOTA (State of the art) Dissease Classification Results]]
 
-### Deliverables
+### Similar products
 - [[Model Products available]]
