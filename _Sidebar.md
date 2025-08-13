@@ -17,6 +17,3 @@
 
 ### Deliverables
 - [[Model Products available]]
-
-### Notes / Worklog
-- [[Research Chest X-ray datasets, papers...]]
