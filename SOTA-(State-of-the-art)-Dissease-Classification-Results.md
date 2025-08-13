@@ -1,5 +1,3 @@
-Check SOTA table on [LINK](https://arxiv.org/pdf/2312.16151)
-
 ### State of the art (AUC/AUROC) — multi-label chest X-ray classification
 
 | Dataset                             | Paper / System (link)                                                                                                                             |      Year | Model / Notes                                                | Eval setting                                            | AUC (macro or per-task)                                            |
@@ -27,3 +25,7 @@ Check SOTA table on [LINK](https://arxiv.org/pdf/2312.16151)
 [2]: https://cdn.aaai.org/ojs/3834/3834-13-6892-1-10-20190701.pdf?utm_source=chatgpt.com "A Large Chest Radiograph Dataset with Uncertainty Labels ..."
 [3]: https://arxiv.org/abs/1801.09927?utm_source=chatgpt.com "Diagnose like a Radiologist: Attention Guided Convolutional Neural Network for Thorax Disease Classification"
 [4]: https://www.nature.com/articles/s41598-019-42294-8?utm_source=chatgpt.com "Comparison of Deep Learning Approaches for Multi-Label ..."
+
+Check SOTA table on [LINK](https://arxiv.org/pdf/2312.16151)
+
+<img width="662" height="485" alt="image" src="https://github.com/user-attachments/assets/b802f23d-16c0-4633-9b09-b43f8d63f23e" />
