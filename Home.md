@@ -9,7 +9,6 @@ Bienvenido/a al proyecto de tesis UDEM (PEF · Fall 2025).
 - 📚 [[Previous papers]]
 - ✅ [[Previous papers results]]
 - 🚀 [[Model Products available]]
-- 📝 [[Research Chest X‐ray datasets, papers, and related projects]]
 
 
 ## Dataset used in PEF - NIH and/or CheXpert Plus
