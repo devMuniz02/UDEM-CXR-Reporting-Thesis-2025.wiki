@@ -1,3 +1,4 @@
+Good surveys of VLMs [LINK](https://arxiv.org/pdf/2403.02469) [LINK2](https://arxiv.org/pdf/2408.12880)
 ---
 
 ### Table transformers papers
