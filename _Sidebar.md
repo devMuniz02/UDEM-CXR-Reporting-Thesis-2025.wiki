@@ -9,7 +9,7 @@
 - [[Techniques used]]
 
 ### Experiments & Results
-- [[SOTA (State of the art) Disease Classification]]
+- [[SOTA (State of the art) Dissease Classification Results]]
 - [[Previous papers results]]
 
 ### Literature
