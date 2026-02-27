@@ -2,7 +2,7 @@
 
 Welcome to our UDEM Thesis Project (PEF · Fall 2025).
 
-- 👉 [[Chest X‐Ray Datasets]]
+- 👉 [[Chest X Ray Datasets]]
 - 📚 [[Previous papers]]
 - ✅ [[Previous papers results]]
 - 🧪 [[Techniques already implemented by others]]
