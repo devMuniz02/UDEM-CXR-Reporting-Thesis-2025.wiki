@@ -3,7 +3,7 @@
 - [[Home]]
 
 ### Data
-- [[Chest X‐Ray Datasets]]
+- [[Chest X Ray Datasets]]
 
 ### Literature
 - [[Previous papers]]
